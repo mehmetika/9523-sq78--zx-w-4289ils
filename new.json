@@ -1,5 +1,18 @@
 {
   "channel": [ 
+                                {
+      "assets": "https://m.media-amazon.com/images/M/MV5BZTQyNjk2NmUtZWZlYi00ZDY4LWExYzgtNDY1ZGY3YTA2NDhlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "name": "Kardeş Kardeş",
+      "suggestion": "Kardeş Kardeş",
+      "id": "1595124",
+      "links": [
+        {
+          "linkmovie": "https://s1.cdnimgs2760.shop/m7/H3EypUZhZwNlAv5KEHVgERjhZGN4ZUNhESIOGP5VYwV2AP1VER0d0zxL2EhnJ1apmV3AwNhp2uipNs0xi1avr1.m3u8",
+          "language": "Türkçe Dublaj",
+          "subtitle": ""
+        }
+      ]
+    },
                             {
       "assets": "https://m.media-amazon.com/images/M/MV5BMTUyNzk3MjA1OF5BMl5BanBnXkFtZTcwMTE1Njg2MQ@@._V1_FMjpg_UX1000_.jpg",
       "name": "The Incredible Hulk",
